@@ -11,7 +11,7 @@
         </Style>
         <Style id="12">
             <PolyStyle id="13">
-                <color>fffef9f4</color>
+                <color>fffef9f5</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -35,7 +35,7 @@
         </Style>
         <Style id="30">
             <PolyStyle id="31">
-                <color>fffdf7f2</color>
+                <color>fffdf8f3</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -108,14 +108,6 @@
         <Style id="84">
             <PolyStyle id="85">
                 <color>fffffbf7</color>
-                <colorMode>normal</colorMode>
-                <fill>1</fill>
-                <outline>0</outline>
-            </PolyStyle>
-        </Style>
-        <Style id="90">
-            <PolyStyle id="91">
-                <color>fffef9f4</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -257,16 +249,6 @@
                 <outerBoundaryIs>
                     <LinearRing id="82">
                         <coordinates>9.658291457286431,54.97909680667542,0.0 9.658291457286431,54.99673242838388,0.0 9.695979899497486,54.99673242838388,0.0 9.695979899497486,54.97909680667542,0.0 9.658291457286431,54.97909680667542,0.0</coordinates>
-                    </LinearRing>
-                </outerBoundaryIs>
-            </Polygon>
-        </Placemark>
-        <Placemark id="87">
-            <styleUrl>#90</styleUrl>
-            <Polygon id="86">
-                <outerBoundaryIs>
-                    <LinearRing id="88">
-                        <coordinates>10.374371859296481,55.41766697516711,0.0 10.374371859296481,55.43510942310017,0.0 10.412060301507536,55.43510942310017,0.0 10.412060301507536,55.41766697516711,0.0 10.374371859296481,55.41766697516711,0.0</coordinates>
                     </LinearRing>
                 </outerBoundaryIs>
             </Polygon>
