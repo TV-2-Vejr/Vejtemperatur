@@ -1,128 +1,74 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
-    <Document id="5361">
-        <Style id="5366">
-            <PolyStyle id="5367">
+    <Document id="5061">
+        <Style id="5066">
+            <PolyStyle id="5067">
                 <color>fffffbf7</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
             </PolyStyle>
         </Style>
-        <Style id="5372">
-            <PolyStyle id="5373">
+        <Style id="5072">
+            <PolyStyle id="5073">
                 <color>fff7ece0</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
             </PolyStyle>
         </Style>
-        <Style id="5378">
-            <PolyStyle id="5379">
-                <color>fff7ece0</color>
-                <colorMode>normal</colorMode>
-                <fill>1</fill>
-                <outline>0</outline>
-            </PolyStyle>
-        </Style>
-        <Style id="5384">
-            <PolyStyle id="5385">
+        <Style id="5078">
+            <PolyStyle id="5079">
                 <color>fffaf1e8</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
             </PolyStyle>
         </Style>
-        <Style id="5390">
-            <PolyStyle id="5391">
+        <Style id="5084">
+            <PolyStyle id="5085">
                 <color>fffcf5ee</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
             </PolyStyle>
         </Style>
-        <Style id="5396">
-            <PolyStyle id="5397">
-                <color>fffffbf7</color>
-                <colorMode>normal</colorMode>
-                <fill>1</fill>
-                <outline>0</outline>
-            </PolyStyle>
-        </Style>
-        <Style id="5402">
-            <PolyStyle id="5403">
-                <color>fffffbf7</color>
-                <colorMode>normal</colorMode>
-                <fill>1</fill>
-                <outline>0</outline>
-            </PolyStyle>
-        </Style>
-        <Placemark id="5363">
-            <styleUrl>#5366</styleUrl>
-            <Polygon id="5362">
+        <Placemark id="5063">
+            <styleUrl>#5066</styleUrl>
+            <Polygon id="5062">
                 <outerBoundaryIs>
-                    <LinearRing id="5364">
+                    <LinearRing id="5064">
                         <coordinates>9.620603015075377,54.97909680667542,0.0 9.620603015075377,54.99673242838388,0.0 9.658291457286431,54.99673242838388,0.0 9.658291457286431,54.97909680667542,0.0 9.620603015075377,54.97909680667542,0.0</coordinates>
                     </LinearRing>
                 </outerBoundaryIs>
             </Polygon>
         </Placemark>
-        <Placemark id="5369">
-            <styleUrl>#5372</styleUrl>
-            <Polygon id="5368">
+        <Placemark id="5069">
+            <styleUrl>#5072</styleUrl>
+            <Polygon id="5068">
                 <outerBoundaryIs>
-                    <LinearRing id="5370">
+                    <LinearRing id="5070">
                         <coordinates>10.148241206030148,55.95480863537601,0.0 10.148241206030148,55.97201310223141,0.0 10.185929648241205,55.97201310223141,0.0 10.185929648241205,55.95480863537601,0.0 10.148241206030148,55.95480863537601,0.0</coordinates>
                     </LinearRing>
                 </outerBoundaryIs>
             </Polygon>
         </Placemark>
-        <Placemark id="5375">
-            <styleUrl>#5378</styleUrl>
-            <Polygon id="5374">
+        <Placemark id="5075">
+            <styleUrl>#5078</styleUrl>
+            <Polygon id="5074">
                 <outerBoundaryIs>
-                    <LinearRing id="5376">
-                        <coordinates>10.185929648241205,56.143637462110085,0.0 10.185929648241205,56.16075790814074,0.0 10.223618090452259,56.16075790814074,0.0 10.223618090452259,56.153576599868266,0.0 10.220225457000083,56.14789459800005,0.0 10.222165081078073,56.143637462110085,0.0 10.185929648241205,56.143637462110085,0.0</coordinates>
-                    </LinearRing>
-                </outerBoundaryIs>
-            </Polygon>
-        </Placemark>
-        <Placemark id="5381">
-            <styleUrl>#5384</styleUrl>
-            <Polygon id="5380">
-                <outerBoundaryIs>
-                    <LinearRing id="5382">
+                    <LinearRing id="5076">
                         <coordinates>10.412060301507536,57.15742925611452,0.0 10.412060301507536,57.17409545350086,0.0 10.437365025032488,57.17409545350086,0.0 10.422811010898931,57.15742925611452,0.0 10.412060301507536,57.15742925611452,0.0</coordinates>
                     </LinearRing>
                 </outerBoundaryIs>
             </Polygon>
         </Placemark>
-        <Placemark id="5387">
-            <styleUrl>#5390</styleUrl>
-            <Polygon id="5386">
+        <Placemark id="5081">
+            <styleUrl>#5084</styleUrl>
+            <Polygon id="5080">
                 <outerBoundaryIs>
-                    <LinearRing id="5388">
+                    <LinearRing id="5082">
                         <coordinates>10.412060301507536,57.17409545350086,0.0 10.412060301507536,57.190754139326124,0.0 10.449748743718592,57.190754139326124,0.0 10.449748743718592,57.18688282128716,0.0 10.446787957000083,57.18488190300007,0.0 10.437365025032488,57.17409545350086,0.0 10.412060301507536,57.17409545350086,0.0</coordinates>
-                    </LinearRing>
-                </outerBoundaryIs>
-            </Polygon>
-        </Placemark>
-        <Placemark id="5393">
-            <styleUrl>#5396</styleUrl>
-            <Polygon id="5392">
-                <outerBoundaryIs>
-                    <LinearRing id="5394">
-                        <coordinates>11.052763819095478,57.27393496432016,0.0 11.052763819095478,57.29054862237229,0.0 11.068264601289094,57.29054862237229,0.0 11.082692905000044,57.28388092700004,0.0 11.09035871135641,57.27393496432016,0.0 11.052763819095478,57.27393496432016,0.0</coordinates>
-                    </LinearRing>
-                </outerBoundaryIs>
-            </Polygon>
-        </Placemark>
-        <Placemark id="5399">
-            <styleUrl>#5402</styleUrl>
-            <Polygon id="5398">
-                <outerBoundaryIs>
-                    <LinearRing id="5400">
-                        <coordinates>10.412060301507536,57.604785841542565,0.0 10.412060301507536,57.62124992577001,0.0 10.449748743718592,57.62124992577001,0.0 10.449748743718592,57.60916431673272,0.0 10.447557635396763,57.604785841542565,0.0 10.412060301507536,57.604785841542565,0.0</coordinates>
                     </LinearRing>
                 </outerBoundaryIs>
             </Polygon>
