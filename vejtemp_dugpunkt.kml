@@ -1,38 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
-    <Document id="621">
-        <Style id="626">
-            <PolyStyle id="627">
+    <Document id="519">
+        <Style id="524">
+            <PolyStyle id="525">
                 <color>fffffbf7</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
             </PolyStyle>
         </Style>
-        <Style id="632">
-            <PolyStyle id="633">
-                <color>fff7ebde</color>
-                <colorMode>normal</colorMode>
-                <fill>1</fill>
-                <outline>0</outline>
-            </PolyStyle>
-        </Style>
-        <Placemark id="623">
-            <styleUrl>#626</styleUrl>
-            <Polygon id="622">
+        <Placemark id="521">
+            <styleUrl>#524</styleUrl>
+            <Polygon id="520">
                 <outerBoundaryIs>
-                    <LinearRing id="624">
+                    <LinearRing id="522">
                         <coordinates>8.86683417085427,55.97201310223141,0.0 8.86683417085427,55.98920992154659,0.0 8.904522613065327,55.98920992154659,0.0 8.904522613065327,55.97201310223141,0.0 8.86683417085427,55.97201310223141,0.0</coordinates>
-                    </LinearRing>
-                </outerBoundaryIs>
-            </Polygon>
-        </Placemark>
-        <Placemark id="629">
-            <styleUrl>#632</styleUrl>
-            <Polygon id="628">
-                <outerBoundaryIs>
-                    <LinearRing id="630">
-                        <coordinates>9.206030150753767,56.12650938713476,0.0 9.206030150753767,56.143637462110085,0.0 9.243718592964823,56.143637462110085,0.0 9.243718592964823,56.12650938713476,0.0 9.206030150753767,56.12650938713476,0.0</coordinates>
                     </LinearRing>
                 </outerBoundaryIs>
             </Polygon>
