@@ -113,14 +113,6 @@
                 <outline>0</outline>
             </PolyStyle>
         </Style>
-        <Style id="122">
-            <PolyStyle id="123">
-                <color>fffffbf7</color>
-                <colorMode>normal</colorMode>
-                <fill>1</fill>
-                <outline>0</outline>
-            </PolyStyle>
-        </Style>
         <Placemark id="35">
             <styleUrl>#38</styleUrl>
             <Polygon id="34">
@@ -256,16 +248,6 @@
             <Polygon id="112">
                 <outerBoundaryIs>
                     <LinearRing id="114">
-                        <coordinates>9.281407035175878,55.225291078380735,0.0 9.281407035175878,55.24281838711835,0.0 9.319095477386933,55.24281838711835,0.0 9.319095477386933,55.225291078380735,0.0 9.281407035175878,55.225291078380735,0.0</coordinates>
-                    </LinearRing>
-                </outerBoundaryIs>
-            </Polygon>
-        </Placemark>
-        <Placemark id="119">
-            <styleUrl>#122</styleUrl>
-            <Polygon id="118">
-                <outerBoundaryIs>
-                    <LinearRing id="120">
                         <coordinates>9.922110552763817,55.98920992154659,0.0 9.922110552763817,56.00639909517248,0.0 9.959798994974873,56.00639909517248,0.0 9.959798994974873,55.98920992154659,0.0 9.922110552763817,55.98920992154659,0.0</coordinates>
                     </LinearRing>
                 </outerBoundaryIs>
