@@ -3,7 +3,7 @@
     <Document id="1">
         <Style id="6">
             <PolyStyle id="7">
-                <color>fffbf4ed</color>
+                <color>fffaf2e9</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -11,55 +11,7 @@
         </Style>
         <Style id="12">
             <PolyStyle id="13">
-                <color>fffcf6f0</color>
-                <colorMode>normal</colorMode>
-                <fill>1</fill>
-                <outline>0</outline>
-            </PolyStyle>
-        </Style>
-        <Style id="18">
-            <PolyStyle id="19">
-                <color>fffaf1e8</color>
-                <colorMode>normal</colorMode>
-                <fill>1</fill>
-                <outline>0</outline>
-            </PolyStyle>
-        </Style>
-        <Style id="24">
-            <PolyStyle id="25">
-                <color>fffcf5ef</color>
-                <colorMode>normal</colorMode>
-                <fill>1</fill>
-                <outline>0</outline>
-            </PolyStyle>
-        </Style>
-        <Style id="30">
-            <PolyStyle id="31">
-                <color>fff9efe4</color>
-                <colorMode>normal</colorMode>
-                <fill>1</fill>
-                <outline>0</outline>
-            </PolyStyle>
-        </Style>
-        <Style id="36">
-            <PolyStyle id="37">
                 <color>fffdf7f1</color>
-                <colorMode>normal</colorMode>
-                <fill>1</fill>
-                <outline>0</outline>
-            </PolyStyle>
-        </Style>
-        <Style id="42">
-            <PolyStyle id="43">
-                <color>fffbf4ed</color>
-                <colorMode>normal</colorMode>
-                <fill>1</fill>
-                <outline>0</outline>
-            </PolyStyle>
-        </Style>
-        <Style id="48">
-            <PolyStyle id="49">
-                <color>fffbf3ec</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -70,7 +22,7 @@
             <Polygon id="2">
                 <outerBoundaryIs>
                     <LinearRing id="4">
-                        <coordinates>9.733668341708542,56.02358062496191,0.0 9.733668341708542,56.04075451276967,0.0 9.771356783919597,56.04075451276967,0.0 9.771356783919597,56.02358062496191,0.0 9.733668341708542,56.02358062496191,0.0</coordinates>
+                        <coordinates>9.771356783919597,56.143637462110085,0.0 9.771356783919597,56.16075790814074,0.0 9.809045226130651,56.16075790814074,0.0 9.809045226130651,56.143637462110085,0.0 9.771356783919597,56.143637462110085,0.0</coordinates>
                     </LinearRing>
                 </outerBoundaryIs>
             </Polygon>
@@ -80,67 +32,7 @@
             <Polygon id="8">
                 <outerBoundaryIs>
                     <LinearRing id="10">
-                        <coordinates>9.771356783919597,56.02358062496191,0.0 9.771356783919597,56.04075451276967,0.0 9.809045226130651,56.04075451276967,0.0 9.809045226130651,56.02358062496191,0.0 9.771356783919597,56.02358062496191,0.0</coordinates>
-                    </LinearRing>
-                </outerBoundaryIs>
-            </Polygon>
-        </Placemark>
-        <Placemark id="15">
-            <styleUrl>#18</styleUrl>
-            <Polygon id="14">
-                <outerBoundaryIs>
-                    <LinearRing id="16">
-                        <coordinates>9.771356783919597,56.143637462110085,0.0 9.771356783919597,56.16075790814074,0.0 9.809045226130651,56.16075790814074,0.0 9.809045226130651,56.143637462110085,0.0 9.771356783919597,56.143637462110085,0.0</coordinates>
-                    </LinearRing>
-                </outerBoundaryIs>
-            </Polygon>
-        </Placemark>
-        <Placemark id="21">
-            <styleUrl>#24</styleUrl>
-            <Polygon id="20">
-                <outerBoundaryIs>
-                    <LinearRing id="22">
                         <coordinates>9.771356783919597,56.16075790814074,0.0 9.771356783919597,56.177870727096774,0.0 9.809045226130651,56.177870727096774,0.0 9.809045226130651,56.16075790814074,0.0 9.771356783919597,56.16075790814074,0.0</coordinates>
-                    </LinearRing>
-                </outerBoundaryIs>
-            </Polygon>
-        </Placemark>
-        <Placemark id="27">
-            <styleUrl>#30</styleUrl>
-            <Polygon id="26">
-                <outerBoundaryIs>
-                    <LinearRing id="28">
-                        <coordinates>10.110552763819094,56.29744705917809,0.0 10.110552763819094,56.314498929084216,0.0 10.148241206030148,56.314498929084216,0.0 10.148241206030148,56.29744705917809,0.0 10.110552763819094,56.29744705917809,0.0</coordinates>
-                    </LinearRing>
-                </outerBoundaryIs>
-            </Polygon>
-        </Placemark>
-        <Placemark id="33">
-            <styleUrl>#36</styleUrl>
-            <Polygon id="32">
-                <outerBoundaryIs>
-                    <LinearRing id="34">
-                        <coordinates>10.110552763819094,56.314498929084216,0.0 10.110552763819094,56.33154318883055,0.0 10.148241206030148,56.33154318883055,0.0 10.148241206030148,56.314498929084216,0.0 10.110552763819094,56.314498929084216,0.0</coordinates>
-                    </LinearRing>
-                </outerBoundaryIs>
-            </Polygon>
-        </Placemark>
-        <Placemark id="39">
-            <styleUrl>#42</styleUrl>
-            <Polygon id="38">
-                <outerBoundaryIs>
-                    <LinearRing id="40">
-                        <coordinates>10.412060301507536,56.382630326007465,0.0 10.412060301507536,56.39964416402053,0.0 10.449748743718592,56.39964416402053,0.0 10.449748743718592,56.382630326007465,0.0 10.412060301507536,56.382630326007465,0.0</coordinates>
-                    </LinearRing>
-                </outerBoundaryIs>
-            </Polygon>
-        </Placemark>
-        <Placemark id="45">
-            <styleUrl>#48</styleUrl>
-            <Polygon id="44">
-                <outerBoundaryIs>
-                    <LinearRing id="46">
-                        <coordinates>10.449748743718592,56.382630326007465,0.0 10.449748743718592,56.39964416402053,0.0 10.487437185929647,56.39964416402053,0.0 10.487437185929647,56.382630326007465,0.0 10.449748743718592,56.382630326007465,0.0</coordinates>
                     </LinearRing>
                 </outerBoundaryIs>
             </Polygon>
