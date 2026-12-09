@@ -3,7 +3,7 @@
     <Document id="1">
         <Style id="6">
             <PolyStyle id="7">
-                <color>fffaf2ea</color>
+                <color>fffbf3eb</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -107,7 +107,7 @@
         </Style>
         <Style id="84">
             <PolyStyle id="85">
-                <color>fffbf4ec</color>
+                <color>fffbf4ed</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -171,7 +171,7 @@
         </Style>
         <Style id="132">
             <PolyStyle id="133">
-                <color>fffcf5ee</color>
+                <color>fffcf5ef</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -243,7 +243,7 @@
         </Style>
         <Style id="186">
             <PolyStyle id="187">
-                <color>fffcf5ef</color>
+                <color>fffcf6ef</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -275,7 +275,7 @@
         </Style>
         <Style id="210">
             <PolyStyle id="211">
-                <color>fff9efe4</color>
+                <color>fff9efe5</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -331,7 +331,7 @@
         </Style>
         <Style id="252">
             <PolyStyle id="253">
-                <color>fff9f0e6</color>
+                <color>fff9f0e7</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -531,7 +531,7 @@
         </Style>
         <Style id="402">
             <PolyStyle id="403">
-                <color>fff8ede1</color>
+                <color>fff8ede2</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -555,7 +555,7 @@
         </Style>
         <Style id="420">
             <PolyStyle id="421">
-                <color>fff8ede1</color>
+                <color>fff8ede2</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -579,7 +579,7 @@
         </Style>
         <Style id="438">
             <PolyStyle id="439">
-                <color>fffcf5ef</color>
+                <color>fffcf6ef</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -587,7 +587,7 @@
         </Style>
         <Style id="444">
             <PolyStyle id="445">
-                <color>fffdf8f3</color>
+                <color>fffef9f4</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -883,7 +883,7 @@
         </Style>
         <Style id="666">
             <PolyStyle id="667">
-                <color>fffbf4ec</color>
+                <color>fffbf4ed</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -891,7 +891,7 @@
         </Style>
         <Style id="672">
             <PolyStyle id="673">
-                <color>fffaf2e9</color>
+                <color>fffaf2ea</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -923,7 +923,7 @@
         </Style>
         <Style id="696">
             <PolyStyle id="697">
-                <color>fffdf8f3</color>
+                <color>fffef9f4</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -971,7 +971,7 @@
         </Style>
         <Style id="732">
             <PolyStyle id="733">
-                <color>fffcf5ee</color>
+                <color>fffcf5ef</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -979,7 +979,7 @@
         </Style>
         <Style id="738">
             <PolyStyle id="739">
-                <color>fffef9f5</color>
+                <color>fffefaf6</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -995,7 +995,7 @@
         </Style>
         <Style id="750">
             <PolyStyle id="751">
-                <color>fffef9f4</color>
+                <color>fffef9f5</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>

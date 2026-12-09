@@ -3,7 +3,7 @@
     <Document id="759">
         <Style id="764">
             <PolyStyle id="765">
-                <color>fffaf2ea</color>
+                <color>fffbf3eb</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -107,7 +107,7 @@
         </Style>
         <Style id="842">
             <PolyStyle id="843">
-                <color>fffbf4ec</color>
+                <color>fffbf4ed</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -171,7 +171,7 @@
         </Style>
         <Style id="890">
             <PolyStyle id="891">
-                <color>fffcf5ee</color>
+                <color>fffcf5ef</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -251,7 +251,7 @@
         </Style>
         <Style id="950">
             <PolyStyle id="951">
-                <color>fffcf5ef</color>
+                <color>fffcf6ef</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -283,7 +283,7 @@
         </Style>
         <Style id="974">
             <PolyStyle id="975">
-                <color>fff9efe4</color>
+                <color>fff9efe5</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -331,7 +331,7 @@
         </Style>
         <Style id="1010">
             <PolyStyle id="1011">
-                <color>fff9f0e6</color>
+                <color>fff9f0e7</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -515,7 +515,7 @@
         </Style>
         <Style id="1148">
             <PolyStyle id="1149">
-                <color>fff8ede1</color>
+                <color>fff8ede2</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -539,7 +539,7 @@
         </Style>
         <Style id="1166">
             <PolyStyle id="1167">
-                <color>fff8ede1</color>
+                <color>fff8ede2</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -563,7 +563,7 @@
         </Style>
         <Style id="1184">
             <PolyStyle id="1185">
-                <color>fffcf5ef</color>
+                <color>fffcf6ef</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -859,7 +859,7 @@
         </Style>
         <Style id="1406">
             <PolyStyle id="1407">
-                <color>fffbf4ec</color>
+                <color>fffbf4ed</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -867,7 +867,7 @@
         </Style>
         <Style id="1412">
             <PolyStyle id="1413">
-                <color>fffaf2e9</color>
+                <color>fffaf2ea</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -899,7 +899,7 @@
         </Style>
         <Style id="1436">
             <PolyStyle id="1437">
-                <color>fffdf8f3</color>
+                <color>fffef9f4</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -947,7 +947,7 @@
         </Style>
         <Style id="1472">
             <PolyStyle id="1473">
-                <color>fffcf5ee</color>
+                <color>fffcf5ef</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -955,7 +955,7 @@
         </Style>
         <Style id="1478">
             <PolyStyle id="1479">
-                <color>fffef9f5</color>
+                <color>fffefaf6</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -971,7 +971,7 @@
         </Style>
         <Style id="1490">
             <PolyStyle id="1491">
-                <color>fffef9f4</color>
+                <color>fffef9f5</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -979,7 +979,7 @@
         </Style>
         <Style id="1496">
             <PolyStyle id="1497">
-                <color>fffffbf7</color>
+                <color>fff9efe4</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>0</outline>
@@ -987,14 +987,6 @@
         </Style>
         <Style id="1502">
             <PolyStyle id="1503">
-                <color>fff9efe4</color>
-                <colorMode>normal</colorMode>
-                <fill>1</fill>
-                <outline>0</outline>
-            </PolyStyle>
-        </Style>
-        <Style id="1508">
-            <PolyStyle id="1509">
                 <color>fffffbf7</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
@@ -2226,7 +2218,7 @@
             <Polygon id="1492">
                 <outerBoundaryIs>
                     <LinearRing id="1494">
-                        <coordinates>12.44723618090452,55.851421132491794,0.0 12.44723618090452,55.86867152334919,0.0 12.484924623115576,55.86867152334919,0.0 12.484924623115576,55.851421132491794,0.0 12.44723618090452,55.851421132491794,0.0</coordinates>
+                        <coordinates>12.44723618090452,56.04075451276967,0.0 12.44723618090452,56.05792076045245,0.0 12.484924623115576,56.05792076045245,0.0 12.484924623115576,56.04075451276967,0.0 12.44723618090452,56.04075451276967,0.0</coordinates>
                     </LinearRing>
                 </outerBoundaryIs>
             </Polygon>
@@ -2236,16 +2228,6 @@
             <Polygon id="1498">
                 <outerBoundaryIs>
                     <LinearRing id="1500">
-                        <coordinates>12.44723618090452,56.04075451276967,0.0 12.44723618090452,56.05792076045245,0.0 12.484924623115576,56.05792076045245,0.0 12.484924623115576,56.04075451276967,0.0 12.44723618090452,56.04075451276967,0.0</coordinates>
-                    </LinearRing>
-                </outerBoundaryIs>
-            </Polygon>
-        </Placemark>
-        <Placemark id="1505">
-            <styleUrl>#1508</styleUrl>
-            <Polygon id="1504">
-                <outerBoundaryIs>
-                    <LinearRing id="1506">
                         <coordinates>12.44723618090452,56.07507936986886,0.0 12.44723618090452,56.09223034287944,0.0 12.484924623115576,56.09223034287944,0.0 12.484924623115576,56.07507936986886,0.0 12.44723618090452,56.07507936986886,0.0</coordinates>
                     </LinearRing>
                 </outerBoundaryIs>
